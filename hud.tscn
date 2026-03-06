@@ -1,0 +1,197 @@
+[gd_scene format=3 uid="uid://rhbrpu2wvmlr"]
+
+[ext_resource type="Texture2D" uid="uid://ca08xa1toa7og" path="res://assets/DS _ DSi - Pokemon Diamond _ Pearl - Backgrounds - Battle Backgrounds.png" id="1_37p78"]
+[ext_resource type="Script" uid="uid://dehhovvmc44s1" path="res://hud.gd" id="1_640wx"]
+[ext_resource type="Texture2D" uid="uid://b724e6fkqrd1m" path="res://assets/Game Boy Advance - Pokemon FireRed _ LeafGreen - Battle Effects - HP Bars & In-battle Menu.png" id="2_64ctp"]
+[ext_resource type="Texture2D" uid="uid://bpkb7l7iwlxbs" path="res://assets/HP Bars & In-battle Menu.png" id="3_8sq4i"]
+[ext_resource type="FontFile" uid="uid://br5t410d77dam" path="res://assets/PKMN RBYGSC.ttf" id="5_a2258"]
+[ext_resource type="AudioStream" uid="uid://pnhqf51engcw" path="res://assets/Teleotipo-sonido.wav" id="6_1xsix"]
+[ext_resource type="AudioStream" uid="uid://d25gdke636ikc" path="res://assets/Aceptar-sonido.wav" id="7_rftc2"]
+[ext_resource type="AudioStream" uid="uid://dkl38ppiki0vs" path="res://assets/ytmp3free.cc_pokemon-capture-sound-effect-free-ringtone-download-youtubemp3free.org.mp3" id="8_61f8s"]
+
+[node name="HUD" type="CanvasLayer" unique_id=469550448]
+script = ExtResource("1_640wx")
+
+[node name="Fondo" type="Sprite2D" parent="." unique_id=643266889]
+position = Vector2(576, 327.00003)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("1_37p78")
+region_enabled = true
+region_rect = Rect2(553.515, 564.40576, 258.75537, 148.16699)
+
+[node name="Islas" type="Sprite2D" parent="." unique_id=19985236]
+position = Vector2(596, 414)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("1_37p78")
+region_enabled = true
+region_rect = Rect2(1486.6819, 839.94324, 269.3247, 146.5282)
+
+[node name="Informacion" type="Sprite2D" parent="." unique_id=637631837]
+position = Vector2(859, 602)
+scale = Vector2(2.5, 2.5)
+texture = ExtResource("2_64ctp")
+region_enabled = true
+region_rect = Rect2(298.01535, 56.549675, 238.27103, 46.667152)
+
+[node name="Combate" type="Sprite2D" parent="." unique_id=583142351]
+position = Vector2(977.00006, 588)
+scale = Vector2(3, 3)
+texture = ExtResource("2_64ctp")
+region_enabled = true
+region_rect = Rect2(146.22574, 3.8570652, 118.863434, 47.771416)
+
+[node name="BarraRival" type="Sprite2D" parent="." unique_id=28890707]
+position = Vector2(448, 128)
+scale = Vector2(3.5, 3.5)
+texture = ExtResource("3_8sq4i")
+
+[node name="BarraJugador" type="Sprite2D" parent="." unique_id=1318432048]
+position = Vector2(963, 460)
+scale = Vector2(3.5, 3.5)
+texture = ExtResource("3_8sq4i")
+
+[node name="MenuAtaque" type="Sprite2D" parent="." unique_id=827101215]
+position = Vector2(920, 587)
+scale = Vector2(3, 3)
+texture = ExtResource("2_64ctp")
+region_enabled = true
+region_rect = Rect2(297.5912, 4.4767704, 159.36215, 47.346725)
+
+[node name="Ataque1" type="Button" parent="MenuAtaque" unique_id=1551207512]
+offset_left = -77.33333
+offset_top = -18.0
+offset_right = -0.33332825
+offset_bottom = -1.0
+theme_override_fonts/font = ExtResource("5_a2258")
+theme_override_font_sizes/font_size = 8
+
+[node name="Ataque2" type="Button" parent="MenuAtaque" unique_id=1264350263]
+offset_right = 77.0
+offset_bottom = 17.0
+theme_override_fonts/font = ExtResource("5_a2258")
+theme_override_font_sizes/font_size = 8
+
+[node name="Ataque3" type="Button" parent="MenuAtaque" unique_id=1728565010]
+offset_left = -76.66667
+offset_top = 0.33333302
+offset_right = 0.33332825
+offset_bottom = 17.333332
+theme_override_fonts/font = ExtResource("5_a2258")
+theme_override_font_sizes/font_size = 8
+
+[node name="Ataque4" type="Button" parent="MenuAtaque" unique_id=672799700]
+offset_top = -18.0
+offset_right = 77.0
+offset_bottom = -1.0
+theme_override_fonts/font = ExtResource("5_a2258")
+theme_override_font_sizes/font_size = 8
+
+[node name="Ataque" type="Button" parent="." unique_id=1020102238]
+offset_left = 843.0
+offset_top = 552.0
+offset_right = 971.0
+offset_bottom = 584.0
+
+[node name="Mochila" type="Button" parent="." unique_id=2091670834]
+offset_left = 1008.0
+offset_top = 552.0
+offset_right = 1136.0
+offset_bottom = 584.0
+
+[node name="Pokemon" type="Button" parent="." unique_id=328939974]
+offset_left = 843.0
+offset_top = 600.0
+offset_right = 971.0
+offset_bottom = 632.0
+
+[node name="Correr" type="Button" parent="." unique_id=1185301413]
+offset_left = 1008.0
+offset_top = 600.0
+offset_right = 1136.0
+offset_bottom = 632.0
+
+[node name="VidaRival" type="Label" parent="." unique_id=872251274]
+offset_left = 533.0
+offset_top = 113.0
+offset_right = 573.0
+offset_bottom = 158.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("5_a2258")
+theme_override_font_sizes/font_size = 16
+
+[node name="VidaJugador" type="Label" parent="." unique_id=380006681]
+offset_left = 1061.0
+offset_top = 450.0
+offset_right = 1101.0
+offset_bottom = 495.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("5_a2258")
+theme_override_font_sizes/font_size = 16
+
+[node name="NombreRival" type="Label" parent="." unique_id=202865281]
+offset_left = 299.0
+offset_top = 108.0
+offset_right = 339.0
+offset_bottom = 131.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("5_a2258")
+theme_override_font_sizes/font_size = 20
+
+[node name="Nombrejugador" type="Label" parent="." unique_id=1513609061]
+offset_left = 831.0
+offset_top = 445.0
+offset_right = 1008.0
+offset_bottom = 490.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("5_a2258")
+theme_override_font_sizes/font_size = 20
+
+[node name="Label" type="Label" parent="." unique_id=1916674692]
+offset_left = 996.0
+offset_top = 448.0
+offset_right = 1053.0
+offset_bottom = 471.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("5_a2258")
+theme_override_font_sizes/font_size = 18
+text = "vida:"
+
+[node name="Label2" type="Label" parent="." unique_id=783696050]
+offset_left = 468.0
+offset_top = 112.0
+offset_right = 525.0
+offset_bottom = 135.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("5_a2258")
+theme_override_font_sizes/font_size = 18
+text = "vida:"
+
+[node name="Dialogos" type="Label" parent="." unique_id=1226365266]
+offset_left = 595.0
+offset_top = 568.0
+offset_right = 1123.0
+offset_bottom = 637.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("5_a2258")
+theme_override_font_sizes/font_size = 20
+
+[node name="TeleotipoSonido" type="AudioStreamPlayer" parent="." unique_id=381022499]
+stream = ExtResource("6_1xsix")
+volume_db = -21.895
+
+[node name="AceptarSonido" type="AudioStreamPlayer" parent="." unique_id=796974535]
+stream = ExtResource("7_rftc2")
+volume_db = -18.246
+
+[node name="FinalSonido" type="AudioStreamPlayer" parent="." unique_id=453195209]
+stream = ExtResource("8_61f8s")
+volume_db = -16.825
+
+[connection signal="pressed" from="MenuAtaque/Ataque1" to="." method="_on_ataque_1_pressed"]
+[connection signal="pressed" from="MenuAtaque/Ataque2" to="." method="_on_ataque_2_pressed"]
+[connection signal="pressed" from="MenuAtaque/Ataque3" to="." method="_on_ataque_3_pressed"]
+[connection signal="pressed" from="MenuAtaque/Ataque4" to="." method="_on_ataque_4_pressed"]
+[connection signal="pressed" from="Ataque" to="." method="_on_ataque_pressed"]
+[connection signal="pressed" from="Mochila" to="." method="_on_mochila_pressed"]
+[connection signal="pressed" from="Pokemon" to="." method="_on_pokemon_pressed"]
+[connection signal="pressed" from="Correr" to="." method="_on_correr_pressed"]

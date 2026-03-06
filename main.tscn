@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://hande1ealwab"]
+
+[ext_resource type="Script" uid="uid://p8q4nsn8x248" path="res://main.gd" id="1_1bvp3"]
+[ext_resource type="PackedScene" uid="uid://rhbrpu2wvmlr" path="res://hud.tscn" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://dvgua1pe1opjk" path="res://rival.tscn" id="2_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://xnmddiymw2rv" path="res://jugador.tscn" id="3_h2yge"]
+[ext_resource type="AudioStream" uid="uid://j2tsckut4xqx" path="res://assets/Musica-sonido.ogg" id="5_lquwl"]
+
+[node name="Main" type="Node2D" unique_id=1098210355]
+script = ExtResource("1_1bvp3")
+
+[node name="HUD" parent="." unique_id=469550448 instance=ExtResource("1_ig7tw")]
+layer = -1
+
+[node name="Rival" parent="." unique_id=1496783337 instance=ExtResource("2_0xm2m")]
+position = Vector2(856, 249)
+
+[node name="Jugador" parent="." unique_id=912309021 instance=ExtResource("3_h2yge")]
+position = Vector2(242, 519)
+
+[node name="Musica" type="AudioStreamPlayer" parent="." unique_id=689593229]
+stream = ExtResource("5_lquwl")
+volume_db = -16.421
+autoplay = true
+
+[connection signal="ataqueSeleccionado" from="HUD" to="." method="_on_hud_ataque_seleccionado"]
+[connection signal="jugadorMuerto" from="HUD" to="." method="_on_hud_jugador_muerto"]
+[connection signal="rivalMuerto" from="HUD" to="." method="_on_hud_rival_muerto"]
+[connection signal="termineLeer" from="HUD" to="." method="_on_hud_termine_leer"]
+[connection signal="datosInicialesR" from="Rival" to="." method="_on_rival_datos_iniciales_r"]
+[connection signal="datosIniciales" from="Jugador" to="." method="_on_jugador_datos_iniciales"]
